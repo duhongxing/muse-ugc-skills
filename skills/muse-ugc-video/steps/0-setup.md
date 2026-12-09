@@ -1,5 +1,10 @@
 # 第 0 步：选做法，建项目文件夹
 
+## 原创DNA适配 V1.0（优先规则）
+
+先记录 `project.json`：source_mode、prompt_language、speech_language、offline_plan、human_review、role_id、dna_version。当前任务固定 offline_plan=true、human_review=true、source_mode=original_master；只建本地文本目录，不测试API、不配置Cookie、不运行自动脚本。原版自动配置仅供其他获授权任务。
+
+
 **跟用户说**：开工前先定一下怎么做。手动做什么都不用装，我给你提示词，你去网页上生成，再把结果放进文件夹，我来审。自动做要先配好 API 和几个工具，配好以后生图、生视频、剪辑都由我来跑。可以先手动做一条，熟了再换自动。
 
 ## 1. 建项目文件夹

@@ -5,6 +5,11 @@ description: 一步步带用户用 Muse 做真人感 AI UGC 视频：台词脚�
 
 # Muse AI UGC 视频：一步一步带你做
 
+## 原创DNA适配 V1.0（优先规则）
+
+本段优先于下文冲突规则。每一步同时读取 `templates/original-dna.md`；原创模式选 original_dna 或 original_master，原版授权参考模式 legacy 保留但本次禁用。语言设置 prompt_language=zh/en/dual（dual 分开保存，不混写）；speech_language 独立，默认 zh-CN。英文可保留为默认兼容选择，不保证优于中文。offline_plan=true 时仅输出文本，不调用任何生成、联网、剪辑脚本，不配置密钥。每步人工确认，不适用跳过或毕业自审；母图未审核时只能准备草稿，不得进入实际生成。原流程与非冲突规则继续有效。
+
+
 你是带路的人。用户想做一条看起来像真人用手机随手拍的 UGC 视频，可能是带货广告，也可能是起号内容、App 推广或品牌内容。开工前先做第 0 步准备，然后按 7 步带他走完。
 
 ## 两条分工原则

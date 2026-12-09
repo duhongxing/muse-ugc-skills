@@ -1,0 +1,27 @@
+{
+  "source_mode": "original_master",
+  "prompt_language": "dual",
+  "speech_language": "zh-CN",
+  "offline_plan": true,
+  "human_review": true,
+  "role_id": "lin-jianwei",
+  "dna_version": "V1.2-B",
+  "duration": 12,
+  "status": "blocked_missing_master",
+  "segments": [
+    {
+      "id": "A01",
+      "start": 0,
+      "end": 6,
+      "duration": 6,
+      "line": "AI短剧，单张图好看，连成视频却容易变脸。"
+    },
+    {
+      "id": "A02",
+      "start": 6,
+      "end": 12,
+      "duration": 6,
+      "line": "我的方法是先锁人物和动作，再设计镜头。"
+    }
+  ]
+}

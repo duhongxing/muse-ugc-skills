@@ -1,0 +1,39 @@
+{
+  "role_id": "lin-jianwei",
+  "name": "林见微",
+  "version": "V1.2-B",
+  "source": "2026-11-11 文字方案B；2026-11-23 口播记录",
+  "age": 24,
+  "height_cm": 168,
+  "face": "偏长鹅蛋脸",
+  "proportions": {
+    "three_sections": null,
+    "five_eyes": null
+  },
+  "features": {
+    "brows": "自然平缓眉",
+    "eyes": "深茶棕略长杏眼",
+    "nose": "自然挺直鼻梁",
+    "lips": "浅玫瑰自然唇"
+  },
+  "hair": "黑茶锁骨发，左偏分，发尾微内弯",
+  "skin": "自然白皙真实肤质",
+  "accessories": "左耳银色弯月耳饰",
+  "historical_sliders": {
+    "face_length": 62,
+    "face_width": 46,
+    "eye_length": 60,
+    "eye_height": 46,
+    "eye_roundness": 42,
+    "outer_eye_upturn": 22,
+    "nose_bridge": 53,
+    "nose_tip_roundness": 63,
+    "mouth_width": 47,
+    "lip_thickness": 48
+  },
+  "slider_note": "历史设计滑杆，非实际测量；不据此重建正式脸",
+  "master_path": "ref/master.png",
+  "master_sha256": null,
+  "master_status": "blocked_missing_master",
+  "human_approved": false
+}
